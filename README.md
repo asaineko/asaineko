@@ -6,11 +6,11 @@
 
 ## Languages
 
-[![Languages](https://skillicons.dev/icons?i=c,cpp,cs,cmake,go,dotnet,html,css,js,ts,php,haskell,dart,kotlin,rust,py,lua,graphql,wasm)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=c,cpp,cs,cmake,go,html,css,js,ts,php,haskell,dart,kotlin,rust,py,lua,graphql,wasm)](https://skillicons.dev)
 
 ## Environments
 
-[![Environments](https://skillicons.dev/icons?i=docker,kubernetes,terraform,cloudflare,workers,nginx,redis,rabbitmq,sqlite,mysql,postgres,mongodb,nodejs,react,svelte,flutter,laravel,ktor,supabase)](https://skillicons.dev)
+[![Environments](https://skillicons.dev/icons?i=docker,kubernetes,terraform,cloudflare,workers,nginx,redis,rabbitmq,sqlite,mysql,postgres,mongodb,dotnet,nodejs,react,svelte,flutter,laravel,ktor,supabase)](https://skillicons.dev)
 
 ## Operating Systems
 
